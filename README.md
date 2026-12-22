@@ -1,5 +1,7 @@
 # Sanctions Screening MCP Server (OFAC, UN, EU, UK)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wiks-sq-sanctions-screening-mcp-67c2a272/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wiks-sq-sanctions-screening-mcp-67c2a272)
+
 [![Apify Actor](https://img.shields.io/badge/Apify-Actor-blue)](https://apify.com/wikssq/sanctions-screening-mcp?fpr=github)
 
 A remote MCP server that lets Claude, Cursor, VS Code, n8n or any MCP client fuzzy-screen person, company and vessel names against the **OFAC SDN list, the UN Security Council consolidated list, the EU consolidated financial sanctions list and the UK sanctions list**, including aliases. Lists are re-downloaded from the official sources every 6 hours.
